@@ -10,10 +10,10 @@ Yet Another Linux Shellcode for CTF Challenges
 
 ## Usage
 ```bash
-LHOST=? LPORT=? make            # Build
-LHOST=? LPORT=? make rebuild    # Build After Cleanup
-                make clean      # Cleanup
-                make raw        # Show as Escaped String
+LHOST=<IP> LPORT=<PORT> make            # Build
+LHOST=<IP> LPORT=<PORT> make rebuild    # Build After Cleanup
+                        make clean      # Cleanup
+                        make raw        # Dump
 ```
 
 
