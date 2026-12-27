@@ -16,15 +16,15 @@ section .text
 _start:
     xor rax, rax
 
-    mov rdi, 0x1
-    lea rsi, [rel debug]
-    mov rdx, debug_len
-    mov rax, 0x1
+    mov rdi, 0x1            ; unsigned int fd   <= stdout
+    lea rsi, [rel argv2]    ; const char *buf   <= argv2
+    mov rdx, argv3          ; size_t count      <= argv3
+    mov rax, 0x1            ; write()
     syscall
 
-    mov rdi, 0x0
-    mov rax, 0x3C
+    mov rdi, 0x0            ; int error_code    <= 0x0
+    mov rax, 0x3C           ; exit()
     syscall
 
-debug       db "x64 Yet Another Linux Shellcode", 0x0A, 0
-debug_len   equ $ - debug - 1
+argv2       db "x64 Yet Another Linux Shellcode", 0x0A, 0
+argv3       equ $ - argv2 - 1

@@ -19,16 +19,16 @@ _start:
 execute:
     xor eax, eax
 
-    pop ebx
-    mov ecx, eax
-    mov edx, eax
-    mov eax, 0xB
+    pop ebx                 ; const char *filename      <= argv1 (JMP-CALL-POP)
+    mov ecx, eax            ; const char *const *argv   <= NULL
+    mov edx, eax            ; const char *const *envp   <= NULL
+    mov eax, 0xB            ; execve()
     int 0x80
 
-    mov ebx, 0x0
-    mov eax, 0x1
+    mov ebx, 0x0            ; int error_code            <= 0x0
+    mov eax, 0x1            ; exit()
     int 0x80
 
 execute_prepare:
     call execute
-    db "/bin/sh", 0
+    db "/bin/sh", 0         ; argv1
