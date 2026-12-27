@@ -9,7 +9,7 @@ Yet Another Linux Shellcode for CTF Challenges
 
 
 ## Usage
-```sh
+```bash
 LHOST=<IP> LPORT=<PORT> make            # Build
 LHOST=<IP> LPORT=<PORT> make rebuild    # Build After Cleanup
                         make clean      # Cleanup
