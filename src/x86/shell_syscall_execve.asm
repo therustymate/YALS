@@ -2,8 +2,8 @@ BITS 32
 
 ; EAX=0xB   execve(
 ; EBX=          const char *filename,
-; ECX=          const compat_uptr_t *argv,
-; EDX=          const compat_uptr_t *envp
+; ECX=          const char *const *argv,
+; EDX=          const char *const *envp
 ; int 0x80  );
 
 ; EAX=0x1   exit(

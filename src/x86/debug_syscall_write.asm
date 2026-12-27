@@ -3,7 +3,7 @@ BITS 32
 ; EAX=0x4   write(
 ; EBX=          unsigned int fd,
 ; ECX=          const char *buf,
-; EDX=          compat_size_t count
+; EDX=          size_t count
 ; int 0x80  );
 
 ; EAX=0x1   exit(
