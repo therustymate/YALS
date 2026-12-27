@@ -1,5 +1,6 @@
 NASM       := nasm
 NASMFLAGS  := -f bin -Wall
+NASM_DEFS  := -DLHOST='"$(LHOST)"' -DLPORT='"$(LPORT)"'
 
 CXX        := g++
 CXXFLAGS   := -Wall -Wextra -O2
@@ -27,11 +28,11 @@ all: $(LOADER_BINS) $(BINS)
 
 # x86 assembly
 $(BIN_DIR)/x86/%.bin: $(SRC_DIR)/x86/%.asm | $(BIN_DIR)/x86
-	$(NASM) $(NASMFLAGS) -o $@ $<
+	$(NASM) $(NASMFLAGS) $(NASM_DEFS) -o $@ $<
 
 # x64 assembly
 $(BIN_DIR)/x64/%.bin: $(SRC_DIR)/x64/%.asm | $(BIN_DIR)/x64
-	$(NASM) $(NASMFLAGS) -o $@ $<
+	$(NASM) $(NASMFLAGS) $(NASM_DEFS) -o $@ $<
 
 # x86 loader
 $(BIN_DIR)/loader_x86: $(LOADER_SRC) | $(BIN_DIR)

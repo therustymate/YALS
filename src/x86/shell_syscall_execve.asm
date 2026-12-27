@@ -31,5 +31,4 @@ execute:
 
 execute_prepare:
     call execute
-
-cmd db "/bin/sh", 0
+    db "/bin/sh", 0

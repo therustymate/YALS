@@ -8,6 +8,14 @@ Yet Another Linux Shellcode for CTF Challenges
 > **Any use of this project and associated materials outside authorized CTF environments is strictly prohibited.** Unauthorized access to systems, networks, or devices using these materials may result in serious legal consequences.
 
 
+## Usage
+```bash
+LHOST=? LPORT=? make            # Build
+LHOST=? LPORT=? make rebuild    # Build After Cleanup
+                make clean      # Cleanup
+                make raw        # Show as Escaped String
+```
+
 
 ## References
 * [https://syscalls.mebeim.net/?table=x86/64/x64/latest](https://syscalls.mebeim.net/?table=x86/64/x64/latest)
