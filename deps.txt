@@ -1,0 +1,142 @@
+
+========================================
+System Information
+========================================
+OS:           Fedora release 45 (Forty Five)
+Architecture: x86_64
+Kernel:       7.3.11-300.fc45.x86_64
+
+========================================
+Common Packages
+========================================
+
+* nasm
+    [Installed]
+        * nasm-0:3.02-2.fc45.x86_64
+    [Available]
+        * nasm-0:3.02-2.fc45.x86_64
+
+* gcc
+    [Installed]
+        * gcc-0:16.2.1-3.fc45.x86_64
+    [Available]
+        * gcc-0:16.2.1-2.fc45.1.x86_64
+        * gcc-0:16.2.1-3.fc45.x86_64
+
+* gcc-c++
+    [Installed]
+        * gcc-c++-0:16.2.1-3.fc45.x86_64
+    [Available]
+        * gcc-c++-0:16.2.1-2.fc45.1.i686
+        * gcc-c++-0:16.2.1-2.fc45.1.x86_64
+        * gcc-c++-0:16.2.1-3.fc45.x86_64
+
+* make
+    [Installed]
+        * make-1:4.4.1-13.fc45.x86_64
+    [Available]
+        * make-1:4.4.1-13.fc45.x86_64
+
+* binutils
+    [Installed]
+        * binutils-0:2.47-1.fc45.x86_64
+    [Available]
+        * binutils-0:2.47-1.fc45.i686
+        * binutils-0:2.47-1.fc45.x86_64
+
+* xxd
+    [Installed]
+        * xxd-2:9.2.1514-1.fc45.x86_64
+    [Available]
+        * xxd-2:9.2.1129-1.fc45.x86_64
+        * xxd-2:9.2.1514-1.fc45.x86_64
+
+* coreutils
+    [Installed]
+        * coreutils-0:9.11-6.fc45.x86_64
+    [Available]
+        * coreutils-0:9.11-6.fc45.x86_64
+
+* sed
+    [Installed]
+        * sed-0:4.10-2.fc45.x86_64
+    [Available]
+        * sed-0:4.10-2.fc45.x86_64
+
+========================================
+x86 (i686) Libraries
+========================================
+
+* glibc.i686
+    [Installed]
+        * glibc-0:2.44-3.fc45.i686
+    [Available]
+        * glibc-0:2.44-1.fc45.i686
+        * glibc-0:2.44-3.fc45.i686
+
+* glibc-devel.i686
+    [Installed]
+        * glibc-devel-0:2.44-3.fc45.i686
+    [Available]
+        * glibc-devel-0:2.44-1.fc45.i686
+        * glibc-devel-0:2.44-3.fc45.i686
+
+* libgcc.i686
+    [Installed]
+        * libgcc-0:16.2.1-3.fc45.i686
+    [Available]
+        * libgcc-0:16.2.1-2.fc45.1.i686
+        * libgcc-0:16.2.1-3.fc45.i686
+
+* libstdc++.i686
+    [Installed]
+        * libstdc++-0:16.2.1-3.fc45.i686
+    [Available]
+        * libstdc++-0:16.2.1-2.fc45.1.i686
+        * libstdc++-0:16.2.1-3.fc45.i686
+
+* libstdc++-devel.i686
+    [Installed]
+        * libstdc++-devel-0:16.2.1-3.fc45.i686
+    [Available]
+        * libstdc++-devel-0:16.2.1-2.fc45.1.i686
+        * libstdc++-devel-0:16.2.1-3.fc45.i686
+
+========================================
+x64 (x86_64) Libraries
+========================================
+
+* glibc.x86_64
+    [Installed]
+        * glibc-0:2.44-3.fc45.x86_64
+    [Available]
+        * glibc-0:2.44-1.fc45.x86_64
+        * glibc-0:2.44-3.fc45.x86_64
+
+* glibc-devel.x86_64
+    [Installed]
+        * glibc-devel-0:2.44-3.fc45.x86_64
+    [Available]
+        * glibc-devel-0:2.44-1.fc45.x86_64
+        * glibc-devel-0:2.44-3.fc45.x86_64
+
+* libgcc.x86_64
+    [Installed]
+        * libgcc-0:16.2.1-3.fc45.x86_64
+    [Available]
+        * libgcc-0:16.2.1-2.fc45.1.x86_64
+        * libgcc-0:16.2.1-3.fc45.x86_64
+
+* libstdc++.x86_64
+    [Installed]
+        * libstdc++-0:16.2.1-3.fc45.x86_64
+    [Available]
+        * libstdc++-0:16.2.1-2.fc45.1.x86_64
+        * libstdc++-0:16.2.1-3.fc45.x86_64
+
+* libstdc++-devel.x86_64
+    [Installed]
+        * libstdc++-devel-0:16.2.1-3.fc45.x86_64
+    [Available]
+        * libstdc++-devel-0:16.2.1-2.fc45.1.x86_64
+        * libstdc++-devel-0:16.2.1-3.fc45.x86_64
